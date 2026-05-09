@@ -1,15 +1,23 @@
-🚀 Async/Await in .NET Core
+# 🚀 Async/Await in .NET Core
 
-Simple and beginner-friendly explanation of how async and await work internally in ASP.NET Core.
+Simple and beginner-friendly explanation of how `async` and `await` work internally in ASP.NET Core.
 
-📌 Topics Covered
-✅ What async and await actually do
-✅ Why await does NOT block threads
-✅ Blocking vs Non-Blocking code
-✅ How the .NET Thread Pool works
-✅ How ASP.NET Core handles concurrent requests
-✅ How .NET resumes the correct request after await
-❌ Blocking Code
+---
+
+# 📌 Topics Covered
+
+- ✅ What `async` and `await` actually do
+- ✅ Why `await` does NOT block threads
+- ✅ Blocking vs Non-Blocking code
+- ✅ How the .NET Thread Pool works
+- ✅ How ASP.NET Core handles concurrent requests
+- ✅ How .NET resumes the correct request after `await`
+
+---
+
+# ❌ Blocking Code
+
+```csharp
 [HttpGet]
 public IActionResult GetData()
 {
@@ -17,7 +25,6 @@ public IActionResult GetData()
 
     return Ok("Done");
 }
-
 Thread.Sleep() blocks the thread for 5 seconds.
 
 ✅ Async Code
